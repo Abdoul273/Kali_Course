@@ -1212,6 +1212,7 @@ class AProposScreen extends StatelessWidget {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
+                  SizedBox(width: 10.0),
                   IconButton(
                     icon: const Icon(Icons.chat, color: Colors.white),
                     style: IconButton.styleFrom(
@@ -1244,7 +1245,6 @@ class AProposScreen extends StatelessWidget {
                     onPressed: () => _launchUrl("https://m.me/Anonymous"),
                   ),
                 ],
-                spacing: 8,
               ),
             ],
           ),
